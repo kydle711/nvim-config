@@ -1,0 +1,13 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+.neoconf.json
+LICENSE
+README.md
+lazyvim.json
+stylua.toml
