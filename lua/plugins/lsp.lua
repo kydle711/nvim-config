@@ -9,6 +9,7 @@ return {
       servers = {
         ruff = {},
         pyright = {},
+        rust_analyzer = { enabled = false },
       },
     },
   },
